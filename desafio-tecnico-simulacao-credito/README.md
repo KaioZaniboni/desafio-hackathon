@@ -49,7 +49,7 @@ Os usuários são armazenados no banco de dados com senhas hasheadas via BCrypt.
 - **Password:** `admin123`
 - **Email:** `testuser@simulacaocredito.com`
 
-> **🔒 Segurança:** Todas as senhas são armazenadas com hash BCrypt (work factor 12) no banco de dados. Nenhuma credencial está hardcoded no código.
+> **🔒 Segurança:** Todas as senhas são armazenadas com hash BCrypt (work factor 12) no banco de dados.
 
 ### **Consultar Usuários no Banco**
 
